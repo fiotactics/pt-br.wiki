@@ -1,1 +1,1 @@
-Welcome to the pt-br wiki!
+Seja bem-vindo à wiki em português!
