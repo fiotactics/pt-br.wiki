@@ -4,7 +4,7 @@ Define o quanto essa unidade consegue apanhar em combate.
 ## ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/ap.png) Pontos de Ação (AP)<br/>
 Recurso usado para invocar cartas físicas.
 
-## ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/mp.png) Pontos de Mana (MP)<br/>
+## ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/mp.png) Pontos de Magia (MP)<br/>
 Recurso usado para invocar cartas mágicas. 
 
 ## ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/vit.png) Vitalidade (VIT)<br/>
