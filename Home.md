@@ -1,5 +1,5 @@
 Seja bem-vindo à wiki em português!
 
-- [Tutoriais](./Tutoriais)
+- [Tutoriais](Tutoriais)
 - [Atributos](Atributos)
-- [Efeitos](/Efeitos)
+- [Efeitos](Efeitos)
