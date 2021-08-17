@@ -1,3 +1,3 @@
-Começando Agora
-Primeiros Passos
-Batalha
+- Começando Agora
+- Primeiros Passos
+- Batalha
