@@ -1,4 +1,4 @@
-Existem 6 elementos divididos em 3 grupos de 'opostos': Fogo/Água, Vento/Terra e Luz/Escuridão.
+Existem 6 elementos divididos em 3 grupos de 'opostos': Fogo/Água, Vento/Terra e Luz/Trevas.
 
 Atacar uma unidade...
 
