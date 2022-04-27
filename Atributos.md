@@ -7,6 +7,9 @@ Recurso usado para invocar cartas físicas.
 ### ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/mp.png) Pontos de Magia (MP)<br/>
 Recurso usado para invocar cartas mágicas. 
 
+### ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/casttime.png) Tempo de Combate (CT)<br/>
+Recurso usado para invocar qualquer tipo de carta. Ele se recupera pouco a pouco no decorrer dos turnos de outras unidades.
+
 ### ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/vit.png) Vitalidade (VIT)<br/>
 Define a quantidade máxima de HP da unidade.
 
@@ -30,6 +33,3 @@ Define o quanto a unidade consegue se mover pelo mapa ao utilizar cartas de movi
 
 ### ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/spd.png) Velocidade (SPD)<br/>
 Define o quão rápido o CT dessa unidade se regenera, e consequentemente quem age primeiro em combate.
-
-### ![](https://raw.githubusercontent.com/fiotactics/pt-br/main/images/casttime.png) Tempo de Combate (CT)<br/>
-Recurso usado para invocar qualquer tipo de carta. Ele se recupera pouco a pouco no decorrer dos turnos de outras unidades.
